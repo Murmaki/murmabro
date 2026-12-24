@@ -9,7 +9,7 @@ Navigateur léger pour Windows 11, sombre et violet.
 
 ## Installer
 
-1. Télécharge `MurmaBro.zip` depuis la [dernière version](https://github.com/Murmaki/murmabro/releases/latest).
+1. Télécharge [MurmaBro-0.4.zip](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.4.zip).
 2. Dézippe-le sur le Bureau ou dans Documents, pas dans `Program Files`.
 3. Lance `MurmaBro.exe`. Windows peut afficher une alerte, car l'appli n'est pas signée.
 
