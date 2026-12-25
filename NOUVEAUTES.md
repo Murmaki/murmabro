@@ -1,5 +1,11 @@
 # Nouveautés
 
+## Android 0.8
+
+- Page Extensions : chaque module s'active ou se désactive d'un appui
+- Nouveaux modules : refuser les cookies, copier partout
+- Ajout de scripts depuis Greasy Fork, avec la liste des sites concernés avant d'accepter
+
 ## Android 0.7
 
 - Barre de recherche MurmaBro à poser sur l'écran d'accueil du téléphone
