@@ -1,5 +1,14 @@
 # Nouveautés
 
+## Android 0.7
+
+- Barre de recherche MurmaBro à poser sur l'écran d'accueil du téléphone
+
+## Android 0.6
+
+- Corrigé : l'appli se fermait en chargeant les icônes ou en ouvrant le tiroir des onglets
+- Rapport de plantage à copier, gardé sur le téléphone
+
 ## Windows 0.5
 
 - Extensions du Chrome Web Store et d'Edge, avec barre d'outils et panneau latéral

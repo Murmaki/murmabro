@@ -10,7 +10,7 @@ Navigateur léger et sombre, pour Windows 11 et Android.
 
 ## Android 8 et plus
 
-1. Télécharge [MurmaBro-0.5.apk](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.5.apk) sur le téléphone.
+1. Télécharge [MurmaBro-0.7.apk](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.7.apk) sur le téléphone.
 2. Ouvre-le et autorise l'installation.
 
 Les versions suivantes s'installent depuis MurmaBro, sur les deux.
