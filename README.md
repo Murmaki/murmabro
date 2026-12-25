@@ -1,21 +1,23 @@
 # MurmaBro
 
-Navigateur léger pour Windows 11, sombre et violet.
+Navigateur léger et sombre, pour Windows 11 et Android.
 
-- Onglets verticaux, avec mise en veille des onglets inutilisés
-- Bloqueur de pubs uBlock Origin Lite
-- Accueil avec raccourcis et jeux Steam installés
-- Navigation à la manette et mode TV
+## Windows
 
-## Installer
-
-1. Télécharge [MurmaBro-0.4.zip](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.4.zip).
+1. Télécharge [MurmaBro-0.5.zip](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.5.zip).
 2. Dézippe-le sur le Bureau ou dans Documents, pas dans `Program Files`.
 3. Lance `MurmaBro.exe`. Windows peut afficher une alerte, car l'appli n'est pas signée.
 
-Les versions suivantes s'installent depuis MurmaBro, avec le bouton violet à gauche.
+## Android 8 et plus
 
-## Composants inclus
+1. Télécharge [MurmaBro-0.5.apk](https://github.com/Murmaki/murmabro/raw/main/MurmaBro-0.5.apk) sur le téléphone.
+2. Ouvre-le et autorise l'installation.
+
+Les versions suivantes s'installent depuis MurmaBro, sur les deux.
+
+## Composants inclus dans la version Windows
 
 - [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home), non modifié, sous licence GPLv3 (texte dans `ubol/LICENSE.txt`)
 - Bibliothèques Microsoft WebView2
+
+Les passages sponsorisés viennent de la base [SponsorBlock](https://sponsor.ajay.app), sous licence CC BY-NC-SA 4.0.
